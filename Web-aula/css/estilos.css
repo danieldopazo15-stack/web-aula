@@ -1,0 +1,62 @@
+body {
+ margin: 0;
+ padding: 24px;
+ font-family: Arial, sans-serif;
+ line-height: 1.6;
+ background: #f8f9fa;
+ color: #202122;
+}
+main {
+ max-width: 960px;
+ margin: 0 auto;
+ padding: 24px 32px;
+ background: #ffffff;
+ border: 1px solid #a2a9b1;
+ overflow: hidden;
+}
+h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+h1 { font-size: 2rem; margin: 0; border-bottom: 1px solid #a2a9b1; }
+h2 { font-size: 1.5rem; border-bottom: 1px solid #a2a9b1; margin-top: 1.5em; }
+.subtitulo { font-size: 0.85rem; color: #54595d; margin: 4px 0 16px; }
+a { color: #0645ad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #36c; }
+img { max-width: 100%; height: auto; }
+
+.infobox {
+ float: right;
+ width: 280px;
+ margin: 0 0 16px 24px;
+ padding: 8px;
+ background: #f8f9fa;
+ border: 1px solid #a2a9b1;
+ font-size: 0.85rem;
+}
+.infobox h2 { text-align: center; font-size: 1.1rem; border: 0; margin: 4px 0 8px; background: #cedff2; font-family: Arial, sans-serif; font-weight: bold; }
+.infobox .pie { font-size: 0.75rem; text-align: center; margin: 4px 0 8px; }
+.infobox table { width: 100%; border-collapse: collapse; }
+.infobox th, .infobox td { padding: 4px; vertical-align: top; text-align: left; }
+.infobox th { width: 40%; }
+
+.indice {
+ display: inline-block;
+ padding: 8px 20px 8px 12px;
+ margin: 8px 0;
+ background: #f8f9fa;
+ border: 1px solid #a2a9b1;
+ font-size: 0.9rem;
+}
+.indice h2 { font-family: Arial, sans-serif; font-size: 1rem; font-weight: bold; border: 0; margin: 0; text-align: center; }
+.indice ol { margin: 4px 0 0; padding-left: 24px; }
+
+.datos { border-collapse: collapse; margin: 12px 0; }
+.datos th, .datos td { border: 1px solid #a2a9b1; padding: 6px 12px; text-align: left; }
+.datos th { background: #eaecf0; }
+.referencias { font-size: 0.9rem; }
+
+@media (max-width: 700px) {
+ body { padding: 8px; }
+ main { padding: 16px; }
+ .infobox { float: none; width: auto; margin: 0 0 16px; }
+ .datos { display: block; overflow-x: auto; }
+}
